@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nava Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- اتصال فونت فارسی وزیرمتن -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- هدر سایت -->
+    <header class="header">
+
+        <a href="index.html" class="logo">NAVA SHOP</a>
+
+        <div class="header-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="cart.html">سبد خرید (<span id="cartCount">0</span>)</a>
+        </div>
+
+    </header>
+
+
+    <!-- بنر اصلی سایت -->
+    <section class="banner">
+
+        <h1>خریدی ساده و لذت بخش</h1>
+
+        <p>محصولات مورد علاقه خود را با بهترین قیمت پیدا کنید.</p>
+
+        <a href="#products" class="main-button">مشاهده محصولات</a>
+
+    </section>
+
+
+    <!-- دسته بندی محصولات -->
+    <section class="categories">
+
+        <h2>دسته بندی محصولات</h2>
+
+        <div class="category-list">
+
+            <div class="category">موبایل</div>
+            <div class="category">لپ تاپ</div>
+            <div class="category">لوازم جانبی</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- قسمت محصولات -->
+    <section class="products-section" id="products">
+
+        <h2>محصولات پیشنهادی</h2>
+
+        <!-- کادر جستجوی محصولات -->
+        <div class="search">
+
+            <input type="text" id="searchInput" placeholder="نام محصول را وارد کنید">
+
+            <button id="searchButton">جستجو</button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <div class="products">
+
+            <!-- محصول اول -->
+            <div class="card">
+
+                <img src="images/hedphone.jpg" alt="هدفون">
+
+                <h3>هدفون بی سیم</h3>
+
+                <p>۲,۰۰۰,۰۰۰ تومان</p>
+
+                <a href="product.html?id=1" class="product-button">مشاهده جزئیات</a>
+
+            </div>
+
+
+            <!-- محصول دوم -->
+            <div class="card">
+
+                <img src="images/watch.jpg" alt="ساعت">
+
+                <h3>ساعت هوشمند</h3>
+
+                <p>۳,۰۰۰,۰۰۰ تومان</p>
+
+                <a href="product.html?id=2" class="product-button">مشاهده جزئیات</a>
+
+            </div>
+
+
+            <!-- محصول سوم -->
+            <div class="card">
+
+                <img src="images/mobile.jpg" alt="موبایل">
+
+                <h3>گوشی موبایل</h3>
+
+                <p>۲۰,۰۰۰,۰۰۰ تومان</p>
+
+                <a href="product.html?id=3" class="product-button">مشاهده جزئیات</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- فوتر سایت -->
+    <footer class="footer">
+
+        <h3>NAVA SHOP</h3>
+
+        <p>یک تجربه ساده برای خرید اینترنتی</p>
+
+        <p>تمام حقوق این سایت محفوظ است.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

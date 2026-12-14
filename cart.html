@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سبد خرید | Nava Shop</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- هدر سایت -->
+    <header class="header">
+
+        <a href="index.html" class="logo">NAVA SHOP</a>
+
+        <div class="header-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="cart.html">سبد خرید (<span id="cartCount">0</span>)</a>
+        </div>
+
+    </header>
+
+
+    <!-- قسمت اصلی سبد خرید -->
+    <section class="cart-section">
+
+        <h1>سبد خرید من</h1>
+
+        <!-- محصولات سبد خرید با جاوا اسکریپت نمایش داده می شوند -->
+        <div id="cartItems">
+
+            سبد خرید شما خالی است.
+
+        </div>
+
+        <!-- مجموع قیمت -->
+        <div class="cart-total">
+
+            مجموع قیمت:
+
+            <span id="totalPrice">۰ تومان</span>
+
+        </div>
+
+        <p id="cartMessage"></p>
+
+        <a href="index.html" class="product-button">بازگشت به فروشگاه</a>
+
+    </section>
+
+
+    <!-- فوتر -->
+    <footer class="footer">
+
+        <h3>NAVA SHOP</h3>
+
+        <p>یک تجربه ساده برای خرید اینترنتی</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

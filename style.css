@@ -1,0 +1,293 @@
+
+/* تنظیمات کلی سایت */
+body {
+    margin: 0;
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    background-color: #f5f7f5;
+    color: #333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* هدر سایت */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+}
+
+.logo {
+    color: #24845c;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+}
+
+.header-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+/* بنر اصلی */
+.banner {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #e2f1e7;
+    color: #245c40;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #24845c;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+
+/* دسته بندی ها */
+.categories {
+    padding: 30px;
+    text-align: center;
+}
+
+.category-list {
+    display: flex;
+    gap: 20px;
+}
+
+.category {
+    flex: 1;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+
+/* جستجوی محصولات */
+.search {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.search input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+
+/* دکمه ها */
+button {
+    padding: 11px 18px;
+    background-color: #24845c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    
+}
+
+input {
+    font-family: inherit;
+}
+
+/* بخش محصولات */
+.products-section {
+    padding: 30px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.card p {
+    color: #24845c;
+    font-weight: bold;
+}
+
+.product-button {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #24845c;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+
+/* صفحه جزئیات محصول */
+.details {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.details img {
+    width: 40%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.details-info {
+    flex: 1;
+}
+
+.details-info h3 {
+    color: #24845c;
+}
+
+
+/* صفحه سبد خرید */
+.cart-section {
+    margin: 40px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.cart-item p {
+    color: #24845c;
+}
+
+.cart-total {
+    margin: 25px 0;
+    color: #24845c;
+    font-weight: bold;
+}
+
+.remove-button {
+    background-color: #b94a48;
+}
+
+
+/* پیام های سایت */
+#message,
+#cartMessage {
+    color: #24845c;
+}
+
+
+/* فوتر */
+.footer {
+    padding: 30px;
+    text-align: center;
+    background-color: #263c32;
+    color: white;
+}
+
+
+/* تنظیمات تبلت */
+@media (max-width: 900px) {
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details {
+        gap: 20px;
+    }
+
+}
+
+
+/* تنظیمات موبایل */
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .header-links {
+        gap: 15px;
+    }
+
+    .category-list {
+        flex-direction: column;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .details {
+        flex-direction: column;
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .details img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .cart-section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .products-section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+}
